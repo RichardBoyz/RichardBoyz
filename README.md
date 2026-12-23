@@ -1,6 +1,6 @@
 # Hi, I'm RichardBoyz 👋
 
-Full-stack engineer based in Kyoto, Japan ⛩️ — 5 years across frontend and backend, with a soft spot for visual, interactive, and 3D experiences on the web.
+Full-stack engineer based in Kyoto, Japan ⛩️ — 6 years across frontend and backend, with a soft spot for visual, interactive, and 3D experiences on the web.
 
 座標京都的全端工程師 ／ 京都在住のフルスタックエンジニア
 
